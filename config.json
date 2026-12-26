@@ -1,0 +1,73 @@
+{
+  "port": 8765,
+  "discovery_port": 8766,
+  "pin": "1867",
+  "require_pin": false,
+  "enabled": true,
+  "mode": "POINTER",
+  "monitor_index": 0,
+  "flip_x": true,
+  "flip_y": false,
+  "sensitivity": 1.25,
+  "smoothing_min_cutoff": 0.85,
+  "smoothing_beta": 0.025,
+  "deadzone_px": 2.4,
+  "pinch_threshold": 0.25,
+  "pinch_release_ratio": 1.28,
+  "drag_hold_ms": 420,
+  "double_click_window_ms": 460,
+  "scroll_speed": 1.35,
+  "natural_scroll": true,
+  "zoom_speed": 1.2,
+  "swipe_velocity_threshold": 0.82,
+  "two_hand_modifiers": true,
+  "show_hud": true,
+  "active_zone": {
+    "left": 0.1,
+    "top": 0.12,
+    "right": 0.9,
+    "bottom": 0.84
+  },
+  "bindings": {
+    "POINTER": {
+      "pinch_index_click": "mouse:left_click",
+      "pinch_index_double": "mouse:double_click",
+      "pinch_index_drag": "mouse:left_drag",
+      "pinch_middle": "mouse:right_click",
+      "pinch_ring": "mouse:middle_click",
+      "pinch_pinky_zoom": "mouse:zoom",
+      "two_finger_scroll": "mouse:scroll",
+      "rock_on": "hotkey:win+h"
+    },
+    "MEDIA": {
+      "index_vertical": "media:volume_axis",
+      "open_palm_hold": "hotkey:media_play_pause",
+      "pinch_index_click": "hotkey:vol_mute",
+      "two_finger_swipe_right": "hotkey:media_next",
+      "two_finger_swipe_left": "hotkey:media_prev",
+      "three_finger_swipe_right": "hotkey:right",
+      "three_finger_swipe_left": "hotkey:left",
+      "rock_on": "hotkey:f"
+    },
+    "SYSTEM": {
+      "palm_swipe_left": "hotkey:ctrl+win+right",
+      "palm_swipe_right": "hotkey:ctrl+win+left",
+      "two_finger_swipe_left": "hotkey:alt+left",
+      "two_finger_swipe_right": "hotkey:alt+right",
+      "two_finger_swipe_up": "hotkey:win+tab",
+      "two_finger_swipe_down": "hotkey:win+d",
+      "three_finger_swipe_left": "hotkey:win+left",
+      "three_finger_swipe_right": "hotkey:win+right",
+      "three_finger_swipe_up": "hotkey:win+up",
+      "three_finger_swipe_down": "hotkey:win+down",
+      "pinch_index_drag": "system:alt_tab_hold",
+      "pinch_index_click": "hotkey:alt+tab",
+      "pinch_middle": "hotkey:ctrl+c",
+      "pinch_ring": "hotkey:ctrl+v",
+      "pinch_pinky": "hotkey:ctrl+z",
+      "rock_on": "hotkey:win+shift+s",
+      "four_finger_hold": "hotkey:win+h",
+      "thumbs_down_hold": "none"
+    }
+  }
+}

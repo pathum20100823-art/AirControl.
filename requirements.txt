@@ -1,0 +1,5 @@
+aiohttp>=3.9.5
+qrcode>=7.4.2
+pillow>=10.3.0
+pystray>=0.19.5
+pytest>=8.0.0

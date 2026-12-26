@@ -1,0 +1,32 @@
+# Python / PC App
+pc-app/.venv/
+pc-app/venv/
+pc-app/__pycache__/
+pc-app/**/__pycache__/
+pc-app/*.pyc
+pc-app/config.json
+pc-app/*.log
+pc-app/build/
+pc-app/dist/
+pc-app/*.spec
+.pytest_cache/
+
+# Android App
+android-app/.gradle/
+android-app/.idea/
+android-app/local.properties
+android-app/build/
+android-app/app/build/
+android-app/captures/
+android-app/*.iml
+android-app/.kotlin/
+
+# Built Release Binaries (upload these to GitHub Releases instead of git commits)
+releases/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
